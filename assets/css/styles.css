@@ -1,0 +1,27 @@
+body {
+    font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  }
+  
+  .card-img-top {
+    height: 200px;
+    object-fit: cover;
+  }
+  
+  .card {
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  
+  .card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 1.25rem 1.5rem rgba(31, 45, 65, 0.08);
+  }
+  
+  #tagFilters button {
+    margin: 0 0.25rem 0.25rem 0;
+  }
+  
+  @media (max-width: 576px) {
+    header .btn-lg {
+      width: 100%;
+    }
+  }
